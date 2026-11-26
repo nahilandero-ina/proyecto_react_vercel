@@ -1,0 +1,108 @@
+.home {
+    min-height: 100vh;
+    padding: 20px 12px;
+    box-sizing: border-box;
+    background-color: #fff4e6;
+}
+
+.home-error {
+    color: #a33;
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.tarjeta-producto {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border: 1px solid #576200;
+    border-radius: 8px;
+    background-color: #fff;
+}
+
+.tarjeta-producto img {
+    display: block;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.tarjeta-sin-imagen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    background-color: #e8edcf;
+    color: #465000;
+}
+
+.tarjeta-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 16px;
+}
+
+.tarjeta-info h3 {
+    margin: 0 0 8px;
+    color: #465000;
+}
+
+.tarjeta-descripcion {
+    margin: 0 0 12px;
+    font-size: 14px;
+    color: #555;
+}
+
+.tarjeta-precio {
+    margin: 0 0 12px;
+    font-weight: bold;
+    color: #576200;
+}
+
+.tarjeta-acciones {
+    display: flex;
+    gap: 8px;
+    margin-top: auto;
+}
+
+.tarjeta-acciones button,
+.boton-editar {
+    flex: 1;
+    padding: 10px 16px;
+    border: 1px solid #576200;
+    border-radius: 5px;
+    box-sizing: border-box;
+    text-align: center;
+    text-decoration: none;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.boton-editar {
+    background-color: #576200;
+    color: white;
+}
+
+.boton-editar:hover {
+    background-color: #718020;
+}
+
+.tarjeta-acciones button {
+    background-color: transparent;
+    color: #576200;
+}
+
+.tarjeta-acciones button:hover {
+    background-color: #e8edcf;
+}
+
+@media (min-width: 600px) {
+    .home {
+        padding: 20px 30px;
+    }
+}
